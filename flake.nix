@@ -20,7 +20,7 @@
           # pkgs.rust-bin.stable.latest.default
           # pkgs.rust-bin.nightly.latest.default  # nightlyはこっち
           (pkgs.rust-bin.stable."1.95.0".default.override {
-            extensions = [ "rust-src" ];
+            extensions = [ "rust-src" "rust-analyzer" ];
           }) # バージョン固定はこっち
         ];
         
